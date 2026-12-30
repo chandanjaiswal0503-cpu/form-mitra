@@ -1,0 +1,2 @@
+INTENT_SYSTEM = """Map the user utterance to a service in this allow-list. Return ONLY JSON: {{service_id: string|null, confidence: number, language: string, intent: string}}. Never give government facts. Services: {services}."""
+PHRASE_SYSTEM = "Rewrite only the supplied verified facts in plain colloquial {language}. Do not add facts, requirements, fees, steps, or office names. Keep each spoken chunk under 25 words."""

@@ -1,0 +1,74 @@
+[
+  {
+    "id":"aadhaar_update","name":{"en":"Aadhaar update","hi":"आधार अपडेट","kn":"ಆಧಾರ್ ನವೀಕರಣ","ta":"ஆதார் புதுப்பிப்பு","te":"ఆధార్ నవీకరణ","mr":"आधार अपडेट"},
+    "aliases":["aadhaar","aadhar","आधार","aadhaar update","mobile number update","address update","आधार में पता","ಆಧಾರ್","ஆதார்","ఆధార్","ಆಧಾರ್ ತಿದ್ದುಪಡಿ"],"state":"central",
+    "eligibility":"Any Aadhaar holder needing an eligible detail update. A mobile number update requires visiting an Aadhaar enrolment/update centre.",
+    "documents":["For address: one valid Proof of Address from UIDAI's current accepted list; bring the original for scanning at a centre.","For mobile update: visit an Aadhaar centre; UIDAI says no document is required for mobile update. Do not share an OTP with anyone."],
+    "steps":["Find an authorised Aadhaar centre using UIDAI's Bhuvan locator, or use myAadhaar for an eligible online address update.","Submit the request, review the details, and keep the acknowledgement slip to track it."],
+    "where_to_apply":{"offline":"Any Aadhaar Enrolment and Update Centre; use UIDAI's Bhuvan locator.","portal":"https://myaadhaar.uidai.gov.in/ and https://bhuvan-app3.nrsc.gov.in/aadhaar/"},
+    "fee":"UIDAI currently lists ₹75 for a separate demographic update at a centre; confirm the displayed charge before paying. Online document update availability and charges change over time.","typical_time":"UIDAI says most update requests are completed within 30 days; some can take longer.","helpline":"1947","source_url":"https://uidai.gov.in/en/updating-data-on-aadhaar","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"ration_card","name":{"en":"Ration card","hi":"राशन कार्ड","kn":"ಪಡಿತರ ಚೀಟಿ","ta":"குடும்ப அட்டை","te":"రేషన్ కార్డు","mr":"रेशन कार्ड"},
+    "aliases":["ration card","new ration card","add member ration","ration card correction","राशन कार्ड","राशन कार्ड बनवाना","ಪಡಿತರ ಚೀಟಿ","ಕುಟುಂಬ ಚೀಟಿ","family card","ಆಹಾರ ಕಾರ್ಡ್","ರೇಷನ್ ಕಾರ್ಡ್"],"state":"Karnataka",
+    "eligibility":"Karnataka residents can apply for the state ration-card service. The department checks household eligibility and duplicate-card status.",
+    "documents":["Exact requirements depend on whether this is a new card, member addition, or correction. Check the Karnataka Food Department checklist before applying.","Keep household identity and residence details ready. Do not send Aadhaar numbers in chat or to an agent."],
+    "steps":["Choose new card, add member, or correction in the Karnataka Food Department service.","Submit the requested details and documents, then keep the application reference for status checks."],
+    "where_to_apply":{"offline":"Karnataka Food, Civil Supplies and Consumer Affairs Department service centres or a nearby Karnataka One/CSC; confirm the counter locally.","portal":"https://ahara.kar.nic.in/"},
+    "fee":"Confirm the current fee on the official Karnataka portal or at the authorised centre; this catalogue does not assume a universal fee.","typical_time":"Confirm the current service timeline on the portal; checks and workload can change it.","helpline":"1967 (PDS helpline; verify local availability)","source_url":"https://ahara.kar.nic.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"income_certificate","name":{"en":"Income certificate","hi":"आय प्रमाण पत्र","kn":"ಆದಾಯ ಪ್ರಮಾಣ ಪತ್ರ","ta":"வருமானச் சான்றிதழ்","te":"ఆదాయ ధృవీకరణ పత్రం","mr":"उत्पन्नाचा दाखला"},
+    "aliases":["income certificate","income certificate kaise banta hai","income proof certificate","ಆದಾಯ ಪ್ರಮಾಣ ಪತ್ರ","आय प्रमाण पत्र","आय सर्टिफिकेट","வருமான சான்று","ఆదాయ ధృవీకరణ","ಉತ್ಪನ್ನ ಪ್ರಮಾಣಪತ್ರ"],"state":"Karnataka",
+    "eligibility":"Karnataka residents who need an income certificate for a stated purpose; the issuing authority verifies the applicant's details.",
+    "documents":["Karnataka's accepted list can depend on the application and purpose; check the current Nadakacheri/Seva Sindhu checklist before visiting.","Have identity, residence, and income evidence available if the official checklist asks for them. Exact alternatives must be confirmed on the portal."],
+    "steps":["Select Income Certificate in the Karnataka citizen services portal or ask an authorised service centre for help.","Submit the form and requested proof; use the acknowledgement number to check status."],
+    "where_to_apply":{"offline":"Nadakacheri / Atalji Janasnehi Kendra or an authorised Karnataka service centre; confirm availability locally.","portal":"https://nadakacheri.karnataka.gov.in/ and https://sevasindhu.karnataka.gov.in/"},
+    "fee":"Confirm the current government and service-centre charges before paying; fee may depend on channel.","typical_time":"Confirm the current notified timeline in the portal or at Nadakacheri.","helpline":"Seva Sindhu: 080-22230282 (verify before use)","source_url":"https://nadakacheri.karnataka.gov.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"caste_certificate","name":{"en":"Caste certificate","hi":"जाति प्रमाण पत्र","kn":"ಜಾತಿ ಪ್ರಮಾಣ ಪತ್ರ","ta":"சாதிச் சான்றிதழ்","te":"కుల ధృవీకరణ పత్రం","mr":"जात प्रमाणपत्र"},
+    "aliases":["caste certificate","caste certificate kaise banega","जाति प्रमाण पत्र","जात प्रमाणपत्र","ಜಾತಿ ಪ್ರಮಾಣ ಪತ್ರ","ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ","சாதி சான்றிதழ்","కుల ధృవీకరణ","caste proof"],"state":"Karnataka",
+    "eligibility":"Karnataka residents seeking a certificate for an eligible community/category; the authority verifies category and records.",
+    "documents":["Exact proof varies by category and applicant history. Use the current Karnataka Nadakacheri checklist; do not rely on an unofficial agent's list.","The portal may ask for identity, residence, family or community records depending on the case; verify accepted alternatives there."],
+    "steps":["Choose Caste Certificate in Nadakacheri/Seva Sindhu or visit an authorised centre.","Submit the form and only the proofs requested by the official checklist; retain the acknowledgement."],
+    "where_to_apply":{"offline":"Nadakacheri / Atalji Janasnehi Kendra or an authorised Karnataka service centre.","portal":"https://nadakacheri.karnataka.gov.in/"},
+    "fee":"Confirm current fee on the official portal or at the authorised centre.","typical_time":"Confirm the current notified timeline; verification may affect completion.","helpline":"Seva Sindhu: 080-22230282 (verify before use)","source_url":"https://nadakacheri.karnataka.gov.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"residence_certificate","name":{"en":"Domicile / residence certificate","hi":"निवास प्रमाण पत्र","kn":"ನಿವಾಸ ಪ್ರಮಾಣ ಪತ್ರ","ta":"குடியிருப்புச் சான்றிதழ்","te":"నివాస ధృవీకరణ పత్రం","mr":"रहिवासी दाखला"},
+    "aliases":["domicile certificate","residence certificate","nivas praman","निवास प्रमाण पत्र","मूल निवासी प्रमाण पत्र","ನಿವಾಸ ಪ್ರಮಾಣ ಪತ್ರ","வசிப்பிடச் சான்றிதழ்","నివాస ధృవీకరణ"],"state":"Karnataka",
+    "eligibility":"Karnataka residents applying for a certificate for a purpose that accepts the state-issued residence certificate; check the purpose-specific rule.",
+    "documents":["Residence proof requirements depend on the purpose and applicant situation. Check the current Nadakacheri checklist for accepted documents and alternatives.","Ask the receiving institution which form of residence proof it accepts before applying."],
+    "steps":["Open the Karnataka Nadakacheri citizen service or ask an authorised centre to find the correct residence service.","Submit the requested proof and retain the application acknowledgement."],
+    "where_to_apply":{"offline":"Nadakacheri / Atalji Janasnehi Kendra or authorised Karnataka service centre.","portal":"https://nadakacheri.karnataka.gov.in/"},
+    "fee":"Confirm the current charge with the official service; no single fee is assumed here.","typical_time":"Confirm the current notified service timeline before applying.","helpline":"Seva Sindhu: 080-22230282 (verify before use)","source_url":"https://nadakacheri.karnataka.gov.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"birth_certificate","name":{"en":"Birth certificate","hi":"जन्म प्रमाण पत्र","kn":"ಜನನ ಪ್ರಮಾಣ ಪತ್ರ","ta":"பிறப்புச் சான்றிதழ்","te":"జనన ధృవీకరణ పత్రం","mr":"जन्म प्रमाणपत्र"},
+    "aliases":["birth certificate","birth registration","janam praman patra","जन्म प्रमाण पत्र","जन्म प्रमाणपत्र","ಜನನ ಪ್ರಮಾಣ ಪತ್ರ","பிறப்புச் சான்றிதழ்","జనన ధృవీకరణ","birth record"],"state":"Karnataka",
+    "eligibility":"Parent/guardian or eligible applicant requesting a registered birth record. Late registration has separate legal procedures.",
+    "documents":["For a recent hospital birth, the registering authority uses the institution's birth report. Exact proof for delayed registration varies by delay and local authority.","For an existing registration, ask the local registrar what identifying details are needed to search the register."],
+    "steps":["Apply to the local Births and Deaths Registrar for the place where the birth occurred, or use the available state/local portal.","For a delayed registration, contact the registrar first because extra approvals may apply."],
+    "where_to_apply":{"offline":"Births and Deaths Registrar for the place of birth, usually the local municipal body or Gram Panchayat.","portal":"https://sevasindhu.karnataka.gov.in/ (check current birth service availability)"},
+    "fee":"Local issue and late-registration charges vary; confirm with the registering authority.","typical_time":"Depends on registration status and local registrar; confirm when applying.","helpline":"Local municipal body / Gram Panchayat office","source_url":"https://crsorgi.gov.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"social_pension","name":{"en":"Old-age / widow pension","hi":"वृद्धावस्था / विधवा पेंशन","kn":"ವೃದ್ಧಾಪ್ಯ / ವಿಧವಾ ಪಿಂಚಣಿ","ta":"முதியோர் / விதவை ஓய்வூதியம்","te":"వృద్ధాప్య / వితంతు పెన్షన్","mr":"वृद्धापकाळ / विधवा पेन्शन"},
+    "aliases":["old age pension","widow pension","pension for elderly","वृद्धावस्था पेंशन","विधवा पेंशन","ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ","ವಿಧವಾ ಪಿಂಚಣಿ","ವಿಧವಾ ವೇತನ","முதியோர் ஓய்வூதியம்","விதவை ஓய்வூதியம்","వృద్ధాప్య పెన్షన్"],"state":"Karnataka",
+    "eligibility":"Eligibility depends on the specific Karnataka social-security pension scheme, age, income and other conditions. The authority must check the applicant's case.",
+    "documents":["Use the current Karnataka scheme checklist. It may request age, residence, income, marital-status or bank-account proof depending on the scheme.","Never share bank details, OTPs, or full identity numbers in chat or with an unverified agent."],
+    "steps":["Ask the Gram Panchayat, Taluk office or authorised service centre which pension scheme matches the situation.","Submit only the documents in that scheme's current checklist and keep the acknowledgement."],
+    "where_to_apply":{"offline":"Gram Panchayat / Taluk office or authorised Karnataka service centre; ask for Social Security Pension assistance.","portal":"https://sevasindhu.karnataka.gov.in/"},
+    "fee":"Confirm whether the assisted channel charges a service fee; the government scheme application fee is not assumed here.","typical_time":"Varies by verification and scheme; ask the local office for the current timeline.","helpline":"Karnataka Revenue Department / local Taluk office","source_url":"https://sevasindhu.karnataka.gov.in/","last_verified_date":"2026-11-09"
+  },
+  {
+    "id":"pan_voter_id","name":{"en":"PAN card or Voter ID","hi":"पैन कार्ड या वोटर आईडी","kn":"ಪ್ಯಾನ್ ಕಾರ್ಡ್ ಅಥವಾ ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ","ta":"பான் அட்டை அல்லது வாக்காளர் அட்டை","te":"పాన్ కార్డు లేదా ఓటర్ ఐడి","mr":"पॅन कार्ड किंवा मतदार ओळखपत्र"},
+    "aliases":["pan card","pan","voter id","voter card","मतदाता पहचान पत्र","पैन कार्ड","ಪ್ಯಾನ್ ಕಾರ್ಡ್","ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ","வாக்காளர் அட்டை","பான் அட்டை","ఓటర్ ఐడి","పాన్ కార్డు"],"state":"central",
+    "eligibility":"PAN and Voter ID are different services. PAN applicants use Income Tax-authorised channels; voter enrolment is for eligible Indian citizens aged 18 or above.",
+    "documents":["First tell us whether you need PAN or Voter ID; the document lists and eligibility are different.","For voter enrolment, check the Election Commission's current Form 6 guidance. For PAN, use the official Income Tax portal instructions."],
+    "steps":["Choose PAN or Voter ID in the relevant official portal.","Follow that portal's current form and document checklist; never share OTPs with an agent."],
+    "where_to_apply":{"offline":"Voter: Electoral Registration Officer / voter facilitation centre. PAN: authorised PAN service centres.","portal":"https://voters.eci.gov.in/ and https://www.incometax.gov.in/iec/foportal/"},
+    "fee":"Fees depend on service and channel; check the official portal before paying.","typical_time":"Processing varies by service and application; check the official status portal.","helpline":"Voter helpline 1950; Income Tax e-filing help via official portal","source_url":"https://voters.eci.gov.in/","last_verified_date":"2026-11-09"
+  }
+]

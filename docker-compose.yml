@@ -1,0 +1,9 @@
+services:
+  form-mitra:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MOCK_MODE=${MOCK_MODE:-true}
+      - GNANI_API_KEY=${GNANI_API_KEY:-}
+      - GNANI_BASE_URL=${GNANI_BASE_URL:-https://api.gnani.ai}
